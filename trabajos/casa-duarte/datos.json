@@ -4,5 +4,6 @@
   "lugar": "",
   "anio": 2026,
   "descripcion": "Vivienda en una planta con dormitorio gamer de cama rebatible, living, comedor y cocina integrados, y quincho con parrilla. Maqueta por capas con estructura, cubierta, instalaciones, cortes y fichas técnicas.",
-  "orden": 2
+  "orden": 98,
+  "oculto": true
 }

@@ -3,6 +3,6 @@
    Con GitHub configurado, el sitio lee las carpetas solo y esta lista se ignora. */
 window.TRABAJOS = [
   "apartamento",
-  "casa-duarte",
+  "casa-duarte-80m2",
   "distrito-m-905"
 ];
